@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Brainrot Generator</title>
+</head>
+
+<body>
+
+<h1>ブレインロットジェネレーター</h1>
+
+<button onclick="generate()">生成</button>
+
+<p id="result"></p>
+
+<script>
+
+const brainrots = ["A","B","C"];
+const traits = ["Taco","Zombie","Fireworks"];
+const mutations = ["Gold","Diamond","Rainbow"];
+
+function generate(){
+let brainrot = brainrots[Math.floor(Math.random()*brainrots.length)];
+let trait = traits[Math.floor(Math.random()*traits.length)];
+let mutation = mutations[Math.floor(Math.random()*mutations.length)];
+
+document.getElementById("result").innerHTML =
+brainrot + " / 特性: " + trait + " / 変異: " + mutation;
+}
+
+</script>
+
+</body>
+</html>
